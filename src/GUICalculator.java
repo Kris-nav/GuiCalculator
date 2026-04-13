@@ -41,7 +41,7 @@ public class GUICalculator extends JFrame {
         txtDisplay.setHorizontalAlignment(JTextField.RIGHT);
         txtDisplay.setEditable(false);
         txtDisplay.setFont(new Font("SansSerif", Font.PLAIN, 36));
-        txtDisplay.setBackground(new Color(50, 50, 50));
+        txtDisplay.setBackground(new Color(244, 244, 244));
         txtDisplay.setForeground(Color.WHITE);
         txtDisplay.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 16));
         txtDisplay.setPreferredSize(new Dimension(320, 80));
