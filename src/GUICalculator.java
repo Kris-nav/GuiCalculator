@@ -53,7 +53,7 @@ public class GUICalculator extends JFrame {
         btnClear   = createButton("C",  new Color(230, 10, 10, 255), Color.BLACK);
         JLabel spacer = new JLabel();
         spacer.setOpaque(false);
-        btnPercent = createButton("%",  new Color(165, 165, 165), Color.BLACK);
+        btnPercent = createButton("%",  new Color(129, 126, 126), Color.BLACK);
         btnDivide  = createButton("÷",  new Color(255, 159, 10),  Color.WHITE);
 
         // Row 2
