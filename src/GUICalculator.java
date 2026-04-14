@@ -37,17 +37,17 @@ public class GUICalculator extends JFrame {
         txtDisplay = new JTextField("0");
         txtDisplay.setHorizontalAlignment(JTextField.RIGHT);
         txtDisplay.setEditable(false);
-        txtDisplay.setFont(new Font("SansSerif", Font.PLAIN, 36));
+        txtDisplay.setFont(new Font("SansSerif", Font.PLAIN, 52));
         txtDisplay.setBackground(new Color(253, 253, 253));
         txtDisplay.setForeground(Color.BLACK);
         txtDisplay.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 16));
-        txtDisplay.setPreferredSize(new Dimension(320, 80));
+        txtDisplay.setPreferredSize(new Dimension(480, 110));
         add(txtDisplay, BorderLayout.NORTH);
 
         // ── Button Grid
-        JPanel pnlButtons = new JPanel(new GridLayout(5, 4, 6, 6));
+        JPanel pnlButtons = new JPanel(new GridLayout(5, 4, 8, 8));
         pnlButtons.setBackground(new Color(50, 50, 50));
-        pnlButtons.setBorder(BorderFactory.createEmptyBorder(6, 6, 6, 6));
+        pnlButtons.setBorder(BorderFactory.createEmptyBorder(8, 8, 8, 8));
 
         // Row 1
         btnClear   = createButton("C",  new Color(230, 10, 10, 255), Color.BLACK);
@@ -130,14 +130,14 @@ public class GUICalculator extends JFrame {
                 super.paintComponent(g);
             }
         };
-        btn.setFont(new Font("SansSerif", Font.PLAIN, 22));
+        btn.setFont(new Font("SansSerif", Font.PLAIN, 32));
         btn.setBackground(bg);
         btn.setForeground(fg);
         btn.setFocusPainted(false);
         btn.setBorderPainted(false);
         btn.setContentAreaFilled(false);
         btn.setOpaque(false);
-        btn.setPreferredSize(new Dimension(79, 70));
+        btn.setPreferredSize(new Dimension(115, 100));
         btn.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
 
         Color hover = bg.brighter();
